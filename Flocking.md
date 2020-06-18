@@ -20,4 +20,4 @@
 for each boid i:
 	v’ = v + delta(t) * fi;
 	p’ = p + delta(t) * ((v + v’) / 2);
-`
+`.

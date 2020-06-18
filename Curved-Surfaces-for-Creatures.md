@@ -12,7 +12,7 @@
 - Vertex table V with implied index c with references to the G table, every 3 indexes is a triangle.
 - Corner orders must be consistently clockwise.
 - Triangle number: `c.t = (int)c / 3`.
-- Next corner: `c.n = 3 * c.t + (c + 1) % 3)`.
+- Next corner: `c.n = 3 * c.t + ((c + 1) % 3)`.
 - Previous corner: `c.p = c.n.n`.
 - Create opposites table O from table V where nested looping through table G, an entry is recorded if `a.n.v == b.p.v && a.p.v == b.n.v` where a and b are corners from the outer and inner loop respectively.
 - Corner left: `c.l = c.p.o`.
